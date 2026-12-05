@@ -30,6 +30,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 - [Apollo](https://www.apollo.io) - A contact database with outreach tools and a free plan.
 - [ZoomInfo](https://www.zoominfo.com) - The large commercial database of companies and contacts.
 - [Hunter](https://hunter.io) - Finds and verifies email addresses at a company.
+- [FairValid](https://fairvalid.com) - Verifies emails individually or in bulk; requires an account, with 300 shared free workspace credits per month and paid credits beyond that.
 - [Clay](https://www.clay.com) - Builds prospect lists from many data sources at once.
 - [Crunchbase](https://www.crunchbase.com) - Companies, funding rounds and people.
 
