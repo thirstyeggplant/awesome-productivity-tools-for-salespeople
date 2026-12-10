@@ -54,6 +54,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 - [Docusign](https://www.docusign.com) - The best-known e-signature service.
 - [Dropbox Sign](https://sign.dropbox.com) - Simple e-signatures.
 - [Qwilr](https://qwilr.com) - Proposals as web pages.
+- [Doc Tool Shed Quote](https://doctoolshed.com/quote/) - Fill in a quote with line items and export it as an editable Word file or PDF.
 
 ## Demonstrations
 
