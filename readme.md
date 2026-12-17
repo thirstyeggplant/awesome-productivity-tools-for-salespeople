@@ -26,6 +26,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 
 ## Finding prospects
 
+- [Leadsets](https://www.leadsets.ai) - B2B contact data for AI agents, with people and company search, enrichment and email verification, over an API and MCP server; paid, with a free plan.
 - [LinkedIn Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) - Search and alerts over LinkedIn's members.
 - [Apollo](https://www.apollo.io) - A contact database with outreach tools and a free plan.
 - [ZoomInfo](https://www.zoominfo.com) - The large commercial database of companies and contacts.
