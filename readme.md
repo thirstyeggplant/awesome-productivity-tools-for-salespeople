@@ -44,6 +44,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 
 - [Calendly](https://calendly.com) - Lets a prospect pick a time.
 - [Cal.com](https://cal.com) - Open-source scheduling.
+- [Cotton](https://www.heycotton.app/) - A Chrome extension that surfaces the emails needing you and drafts replies and follow-ups for you to send.
 - [Gong](https://www.gong.io) - Records and analyses sales calls.
 - [Fathom](https://fathom.video) - Records and summarises video calls; free for one person.
 - [Fireflies](https://fireflies.ai) - Meeting notes and transcripts sent to the CRM.
