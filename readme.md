@@ -47,6 +47,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 - [Gong](https://www.gong.io) - Records and analyses sales calls.
 - [Fathom](https://fathom.video) - Records and summarises video calls; free for one person.
 - [Fireflies](https://fireflies.ai) - Meeting notes and transcripts sent to the CRM.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 
 ## Proposals and signatures
 
