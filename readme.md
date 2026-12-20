@@ -35,6 +35,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 
 ## Outreach
 
+- [LinkedCamp](https://www.linkedcamp.com) - LinkedIn and email outreach campaigns run from an AI assistant; paid.
 - [Outreach](https://www.outreach.io) - Sequences of email and calls for large teams.
 - [Salesloft](https://www.salesloft.com) - Sequences, calls and forecasting.
 - [lemlist](https://www.lemlist.com) - Personalised cold email campaigns.
