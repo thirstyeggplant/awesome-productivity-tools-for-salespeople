@@ -39,6 +39,7 @@ Most of these are paid per seat, with trials. Laws on contacting people without 
 - [Salesloft](https://www.salesloft.com) - Sequences, calls and forecasting.
 - [lemlist](https://www.lemlist.com) - Personalised cold email campaigns.
 - [Mailshake](https://mailshake.com) - Simple email outreach with follow-ups.
+- [Autotouch AI](https://www.autotouch.ai) - AI sales engagement platform combining account research, email and LinkedIn sequences, a parallel dialer, and HubSpot/Attio CRM sync.
 
 ## Meetings
 
